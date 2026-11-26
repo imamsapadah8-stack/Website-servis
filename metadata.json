@@ -1,0 +1,6 @@
+{
+  "name": "Kawula – Servis Elektronik Rumah Tangga Malang",
+  "description": "Layanan servis perbaikan elektronik rumah tangga di Malang dan sekitarnya. Home service dan antar-jemput dengan harga transparan dan garansi servis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
